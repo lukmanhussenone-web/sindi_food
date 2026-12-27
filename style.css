@@ -1,0 +1,979 @@
+/* --- Base & Typography --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #1f2937;
+    background-color: #ffffff;
+    line-height: 1.5;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* --- 1. Sticky Navbar (Desktop: 80px) --- */
+.navbar {
+    height: 80px;
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #f1f5f9;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1440px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-logo img {
+    height: 44px;
+    width: auto;
+    display: block;
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-menu ul li a {
+    text-decoration: none;
+    color: #334155;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.25s ease;
+}
+
+.nav-menu ul li a:hover {
+    color: #e65c65;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.btn-whatsapp-nav {
+    text-decoration: none;
+    background-color: #25D366;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.25s ease;
+}
+
+.btn-whatsapp-nav:hover {
+    background-color: #1ebe5d;
+}
+
+/* ডেস্কটপ অংশে */
+.hamburger-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.hamburger-btn span {
+    display: block;
+    width: 24px;
+    height: 2.5px;
+    background-color: #1f2937;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* @media (max-width: 768px) এর ভেতরে */
+@media (max-width: 768px) {
+    .hamburger-btn {
+        display: flex; /* মোবাইলে তিনটি দাগ দেখাবে */
+    }
+}
+
+
+/* --- 2. Hero & Overview Section (Desktop: 50/50 Split, 680px Height) --- */
+.hero-section {
+    background-color: #fffaf8;
+    border-bottom: 1px solid #f5ebe6;
+}
+
+.hero-container {
+    max-width: 1440px;
+    min-height: 680px;
+    margin: 0 auto;
+    padding: 50px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 48px;
+}
+
+.hero-carousel {
+    position: relative;
+    width: 100%;
+    max-width: 580px;
+    height: 480px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.hero-carousel .slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+
+.hero-carousel .slide.active {
+    opacity: 1;
+}
+
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.85);
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: #1f2937;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease;
+}
+
+.carousel-arrow:hover {
+    background: #ffffff;
+}
+
+.carousel-arrow.prev { left: 14px; }
+.carousel-arrow.next { right: 14px; }
+
+.carousel-dots {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+}
+
+.carousel-dots .dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.55);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.carousel-dots .dot.active {
+    background-color: #ffffff;
+    width: 22px;
+    border-radius: 10px;
+}
+
+.hero-right h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #18181b;
+    line-height: 1.18;
+    margin-bottom: 16px;
+}
+
+.hero-subtitle {
+    font-size: 17px;
+    color: #52525b;
+    max-width: 480px;
+    margin-bottom: 28px;
+}
+
+.hero-cta-group {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.btn-explore {
+    text-decoration: none;
+    background-color: #d97746;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 13px 26px;
+    border-radius: 8px;
+    transition: background-color 0.25s ease;
+}
+
+.btn-explore:hover {
+    background-color: #c26334;
+}
+
+.btn-whatsapp {
+    text-decoration: none;
+    background-color: #25D366;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 13px 26px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.25s ease;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+}
+
+/* Unified 10+ Years Trust Badge (Warm Cream/Gold) */
+.trust-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #fef3c7;
+    border: 1px solid #fde68a;
+    color: #92400e;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.trust-badge i {
+    color: #d97706;
+    font-size: 18px;
+}
+
+/* --- Common Section Header --- */
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-header h2 {
+    font-size: 36px;
+    color: #18181b;
+    margin-bottom: 8px;
+}
+
+.section-header p {
+    font-size: 15px;
+    color: #64748b;
+}
+
+/* --- 3. Signature Dishes & Menu (Desktop: 4-Column Grid, 24px gap) --- */
+.menu-section {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 70px 40px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.menu-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.menu-img-wrap {
+    width: 100%;
+    height: 190px;
+    overflow: hidden;
+}
+
+.menu-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.menu-info {
+    padding: 18px;
+}
+
+.menu-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.menu-title-row h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.menu-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: #d97746;
+    white-space: nowrap;
+}
+
+.menu-info p {
+    font-size: 13.5px;
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+.menu-tag {
+    display: inline-block;
+    background-color: #f1f5f9;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+.menu-footer-cta {
+    text-align: center;
+    margin-top: 36px;
+}
+
+.btn-full-menu {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+    padding: 11px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.btn-full-menu:hover {
+    border-color: #d97746;
+    color: #d97746;
+}
+
+/* --- 4. Inside Our Kitchen (Asymmetric 3-Image Bento Grid) --- */
+.kitchen-section {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 60px 40px;
+    background-color: #fafafa;
+}
+
+.kitchen-bento {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    height: 520px;
+}
+
+.bento-left,
+.bento-item {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.bento-left {
+    height: 100%;
+}
+
+.bento-right {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 100%;
+}
+
+.bento-item {
+    height: calc(50% - 12px);
+}
+
+.bento-left img,
+.bento-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.bento-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 14px 18px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.78), transparent);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* --- 5. Customer Ratings & Reviews (3-Column Desktop Grid) --- */
+.reviews-section {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 65px 40px;
+}
+
+.rating-summary {
+    font-size: 15px;
+    color: #334155;
+}
+
+.rating-summary i {
+    color: #f59e0b;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.review-card {
+    background-color: #ffffff;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* প্রতিটি কার্ডের আলাদা হালকা অ্যাকসেন্ট বর্ডার */
+.review-card-1 { border-left: 4px solid #f59e0b; }
+.review-card-2 { border-left: 4px solid #25D366; }
+.review-card-3 { border-left: 4px solid #d97746; }
+
+.reviewer-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.reviewer-header img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.reviewer-header h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.reviewer-header .stars {
+    color: #f59e0b;
+    font-size: 12px;
+    margin: 2px 0;
+}
+
+.reviewer-meta {
+    display: block;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.review-quote {
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.55;
+}
+
+.review-dots {
+    display: none;
+}
+
+.reviews-cta {
+    text-align: center;
+    margin-top: 32px;
+}
+
+.btn-google-review {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.btn-google-review:hover {
+    border-color: #1f2937;
+    color: #1f2937;
+}
+
+/* --- 6. About, Location & Footer (#121417 Dark Charcoal) --- */
+.site-footer {
+    background-color: #121417;
+    color: #e2e8f0;
+    padding: 60px 40px 24px 40px;
+}
+
+.footer-grid {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1.2fr 1.2fr;
+    gap: 32px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #262930;
+}
+
+.footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #ffffff;
+margin-bottom: 12px;
+}
+.footer-bio {
+font-size: 13.5px;
+color: #94a3b8;
+margin-bottom: 18px;
+}
+.footer-socials {
+display: flex;
+gap: 12px;
+}
+.footer-socials a {
+width: 34px;
+height: 34px;
+border-radius: 50%;
+background-color: #1e2229;
+color: #ffffff;
+display: flex;
+align-items: center;
+justify-content: center;
+text-decoration: none;
+font-size: 14px;
+transition: background-color 0.25s ease;
+}
+.footer-socials a:hover {
+background-color: #25D366;
+}
+.footer-col h4 {
+font-size: 15px;
+font-weight: 600;
+color: #ffffff;
+margin-bottom: 10px;
+}
+.footer-col p {
+font-size: 13.5px;
+color: #94a3b8;
+margin-bottom: 6px;
+}
+.footer-col p i {
+color: #25D366;
+margin-right: 6px;
+}
+.mt-16 {
+margin-top: 16px;
+}
+.footer-map-box {
+border-radius: 10px;
+overflow: hidden;
+background-color: #1e2229;
+}
+.map-pin-label {
+padding: 8px 12px;
+font-size: 12px;
+color: #e2e8f0;
+background-color: #1e2229;
+}
+.map-pin-label i {
+color: #ef4444;
+margin-right: 5px;
+}
+.footer-bottom {
+max-width: 1440px;
+margin: 0 auto;
+padding-top: 20px;
+text-align: center;
+font-size: 12.5px;
+color: #64748b;
+}
+.mobile-sticky-wa {
+display: none;
+}
+
+/* --- Footer Logo Badge (Dark Background Support) --- */
+.footer-logo {
+    display: inline-block;
+    background-color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
+
+.footer-logo img {
+    height: 36px;
+    width: auto;
+    display: block;
+}
+
+/* =========================================================
+   TABLET & SMALL DESKTOP BREAKPOINT (769px – 1024px)
+   ========================================================= */
+@media (max-width: 1024px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================================================
+   MOBILE RESPONSIVE BREAKPOINT (< 768px / 375px–390px Spec)
+   ========================================================= */
+@media (max-width: 768px) {
+    body {
+        padding-bottom: 64px; /* নিচের ৬৪px স্টিকি WhatsApp বারের জন্য জায়গা */
+    }
+
+    /* 1. Compact Mobile Navbar (Height: 64px, px: 16px, z-index: 100) */
+    .navbar {
+        height: 64px;
+    }
+
+    .nav-container {
+        padding: 0 16px;
+    }
+
+    .brand-logo img {
+        height: 36px;
+    }
+
+    .btn-whatsapp-nav {
+        display: none;
+    }
+
+    .hamburger-btn {
+        display: block;
+        width: 44px;
+        height: 44px;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        background-color: #ffffff;
+        border-bottom: 1px solid #e2e8f0;
+        padding: 16px;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+        z-index: 100;
+    }
+
+    .nav-menu.active {
+        display: block;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .nav-menu ul li a {
+        display: block;
+        padding: 6px 0;
+        font-size: 16px;
+    }
+
+    /* 2. Hero Stack (flex-col, gap: 16px, Carousel 240px, Heading 32px) */
+    .hero-container {
+        display: flex;
+        flex-direction: column;
+        padding: 20px 16px 32px 16px;
+        gap: 16px;
+        min-height: auto;
+    }
+
+    .hero-left,
+    .hero-right {
+        width: 100%;
+    }
+
+    .hero-carousel {
+        max-width: 100%;
+        height: 240px;
+        border-radius: 12px;
+    }
+
+    .hero-right h1 {
+        font-size: 32px;
+        line-height: 1.2;
+        margin-bottom: 12px;
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    /* Stacked full-width CTAs with 48px touch targets */
+    .hero-cta-group {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .btn-explore,
+    .btn-whatsapp {
+        width: 100%;
+        min-height: 48px;
+        justify-content: center;
+        font-size: 15px;
+    }
+
+    .trust-badge {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* 3. Signature Menu 2-Column Compact Grid (12px–16px gap) */
+    .menu-section {
+        padding: 40px 16px;
+    }
+
+    .section-header {
+        margin-bottom: 24px;
+    }
+
+    .section-header h2 {
+        font-size: 28px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .menu-img-wrap {
+        height: 120px;
+    }
+
+    .menu-info {
+        padding: 12px;
+    }
+
+    .menu-title-row {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .menu-title-row h3 {
+        font-size: 14.5px;
+    }
+
+    .menu-price {
+        font-size: 14px;
+    }
+
+    .menu-info p {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    .btn-full-menu {
+        width: 100%;
+        min-height: 48px;
+        justify-content: center;
+    }
+
+    /* 4. Kitchen Mobile Bento (Img 1 full width 200px, Img 2 & 3 side-by-side 120px) */
+    .kitchen-section {
+        padding: 40px 16px;
+    }
+
+    .kitchen-bento {
+        grid-template-columns: 1fr;
+        height: auto;
+        gap: 12px;
+    }
+
+    .bento-left {
+        width: 100%;
+        height: 200px;
+    }
+
+    .bento-right {
+        flex-direction: row;
+        gap: 12px;
+        height: auto;
+    }
+
+    .bento-item {
+        width: 50%;
+        height: 120px;
+    }
+
+    .bento-caption {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    /* 5. Reviews Touch-Enabled Horizontal Swipe Carousel (1 card visible + dots) */
+    .reviews-section {
+        padding: 40px 16px;
+    }
+
+    .reviews-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 16px;
+        padding-bottom: 8px;
+        scrollbar-width: none;
+    }
+
+    .reviews-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .review-card {
+        min-width: 100%;
+        scroll-snap-align: start;
+        padding: 20px;
+    }
+
+    .review-dots {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 14px;
+    }
+
+    .r-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background-color: #cbd5e1;
+        transition: all 0.3s ease;
+    }
+
+    .r-dot.active {
+        background-color: #25D366;
+        width: 20px;
+        border-radius: 10px;
+    }
+
+    /* 6. Stacked Dark Footer (#121417) + Fixed Bottom Sticky WhatsApp Bar (64px) */
+    .site-footer {
+        padding: 40px 16px 24px 16px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .mobile-sticky-wa {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 64px;
+        background-color: #25D366;
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        z-index: 200;
+        box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.15);
+    }
+}
+/* পেছনের ব্লার ওভারলে */
+.nav-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(18, 20, 23, 0.35);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    z-index: 90; /* ন্যাভবারের (z-index: 100) ঠিক নিচে থাকবে */
+}
+
+.nav-overlay.active {
+    display: block;
+}
+
+/* হ্যামবার্গার আইকন ক্লিক করলে ক্রস (X) অ্যানিমেশন */
+.hamburger-btn.active span:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+}
+.hamburger-btn.active span:nth-child(2) {
+    opacity: 0;
+}
+.hamburger-btn.active span:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+}

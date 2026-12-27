@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sindi Food — Authentic Flavours Made With Care | Sylhet</title>
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Local Restaurant SEO Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Sindi Food",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "East Zindabazar",
+        "addressLocality": "Sylhet",
+        "addressCountry": "BD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "1200"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- 1. Sticky Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="brand-logo">
+                <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmyYgj5HogweHYDyAZVmgpSto4npXX6Hn8DL3YtQhfxQ&s=10" alt="Sindi Food Logo">
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#kitchen">Our Kitchen</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#location">Location & Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://wa.me." target="_blank" class="btn-whatsapp-nav">
+                    <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                </a>
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+            </div>
+        </div>
+    </header>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- 2. Hero & Overview Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-container">
+            <!-- Left: Signature Dishes Slideshow Carousel -->
+            <div class="hero-left">
+                <div class="hero-carousel">
+                    <img src="https://www.craftbeermarket.com/wp-content/uploads/2026/11/emphoto.craftfall.2026.-8508-Edit-2-scaled.jpg" class="slide active">
+                    <img src="https://www.foodandwine.com/thmb/fjNakOY7IcuvZac1hR3JcSo7vzI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/FAW-recipes-pasta-sausage-basil-and-mustard-hero-06-cfd1c0a2989e474ea7e574a38182bbee.jpg" alt="Special Beef & Rice Platter" class="slide">
+                    <img src="https://burst.shopifycdn.com/photos/breakfast-from-above.jpg?width=1200&format=pjpg&exif=0&iptc=0" alt="Homestyle Feast" class="slide">
+
+                    <button class="carousel-arrow prev" id="prevSlide" aria-label="Previous Slide">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-arrow next" id="nextSlide" aria-label="Next Slide">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                    <div class="carousel-dots" id="heroDots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Heading, Subtitle, CTAs & Unified Trust Badge -->
+            <div class="hero-right">
+                <h1>Authentic Flavours <br>Made With Care</h1>
+                <p class="hero-subtitle">
+                    Serving Sylhet with passion, hygiene, and freshly prepared meals since 2016.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#menu" class="btn-explore">Explore Menu</a>
+                    <a href="https://wa.me." target="_blank" class="btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+                    </a>
+                </div>
+
+                <div class="trust-badge">
+                    <i class="fa-solid fa-award"></i>
+                    <span>10+ Years of Culinary Excellence</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Signature Dishes & Menu -->
+    <section class="menu-section" id="menu">
+        <div class="section-header">
+            <h2>Signature Dishes & Menu</h2>
+            <p>Freshly prepared local favorites and house specials</p>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Card 1 -->
+            <div class="menu-card">
+                <div class="menu-img-wrap">
+                    <img src="https://images.pexels.com/photos/12737797/pexels-photo-12737797.jpeg?cs=tinysrgb&dpr=1&w=500" alt="Special Kacchi Biriyani">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <h3>Special Kacchi Biriyani</h3>
+                        <span class="menu-price">৳380</span>
+                    </div>
+                    <p>Slow-cooked marinated mutton with aromatic basmati rice.</p>
+                    <span class="menu-tag">Bestseller</span>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="menu-card">
+                <div class="menu-img-wrap">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDpMRwh1SgPbZJmk9J01sI8krg-hvcF1oggn72SW1NkD8x7iH4hyxgUz2u&s=10" alt="Sindhi Mutton Curry">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <h3>Sindhi Mutton Curry</h3>
+                        <span class="menu-price">৳450</span>
+                    </div>
+                    <p>Rich gravy, traditional spices, and tender slow-cooked meat.</p>
+                    <span class="menu-tag">Signature</span>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="menu-card">
+                <div class="menu-img-wrap">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu6sK_D53XtOJ2576UmDmRNSbLXiw4ssDhwgn_GZV3IxvcKXeS-XfRIb-V&s=10" alt="Creamy Chicken Pasta">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <h3>Creamy Chicken Pasta</h3>
+                        <span class="menu-price">৳280</span>
+                    </div>
+                    <p>Rich white sauce, fresh mushrooms, and grilled chicken.</p>
+                    <span class="menu-tag">Popular</span>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="menu-card">
+                <div class="menu-img-wrap">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/048/748/947/small/noodles-with-vegetables-in-a-black-bowl-chopsticks-and-a-coaster-free-photo.jpeg" alt="Wood-Fired Pizza">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <h3>Wood-Fired Pizza</h3>
+                        <span class="menu-price">৳490</span>
+                    </div>
+                    <p>Mozzarella cheese, fresh dough, and house herb sauce.</p>
+                    <span class="menu-tag">Fresh Baked</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-footer-cta">
+            <a href="https://wa.me." target="_blank" class="btn-full-menu">
+                Explore Full Menu <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- 4. Inside Our Kitchen (Bento Grid) -->
+    <section class="kitchen-section" id="kitchen">
+        <div class="section-header">
+            <h2>Inside Our Kitchen</h2>
+            <p>Crafted with Care & Hygiene</p>
+        </div>
+
+        <div class="kitchen-bento">
+            <div class="bento-left">
+                <img src="https://media.istockphoto.com/id/1162911786/photo/the-team-of-cooks-backs-in-the-work-in-the-modern-kitchen-the-workflow-of-the-restaurant-in.jpg?s=612x612&w=0&k=20&c=Nn1xO1gbUGnEzTHp4Sitg_ouob_co3jY5hDv_kHWzxE=" alt="Professional Chefs Cooking">
+                <div class="bento-caption">
+                    <span>Professional Chefs cooking in a spotless, hygienic kitchen</span>
+                </div>
+            </div>
+
+            <div class="bento-right">
+                <div class="bento-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK_87T2OXsAUK3kaQ_8chhd84CK4v6QKKnPi_xCg6qQQ&s=10" alt="Fresh Whole Spices & Ingredients">
+                    <div class="bento-caption">
+                        <span>Fresh Whole Spices, herbs, and locally sourced ingredients</span>
+                    </div>
+                </div>
+
+                <div class="bento-item">
+                    <img src="https://media.istockphoto.com/id/1271539375/photo/modern-kitchen-cooks-prepare-meals-on-the-stove-in-the-kitchen-of-the-restaurant-or-hotel-the.jpg?s=612x612&w=0&k=20&c=a6VGvV1ynMCX4DyZmk962mObOp_W-mIsBuWCmt7WCMA=" alt="Hygienic Packaging & Plating">
+                        <span>Hygienic Packaging, plating, and takeaway preparation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- 5. Customer Ratings & Reviews -->
+    <section class="reviews-section" id="reviews">
+        <div class="section-header">
+            <h2>Customer Ratings & Reviews</h2>
+            <p class="rating-summary">
+                <i class="fa-solid fa-star"></i> <strong>4.9 / 5.0</strong> Google & Local Rating (Based on 1,200+ Reviews in Sylhet)
+            </p>
+        </div>
+
+        <div class="reviews-grid" id="reviewsCarousel">
+            <!-- Review Card 1 -->
+            <div class="review-card review-card-1">
+                <div class="reviewer-header">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-WdJbVoCYu-KMLfUebajH5EhPpq5KpnlKF0teTj-F-2taf4OiNI3uAtOW&s=10" alt="Fahim Ahmed">
+                    <div>
+                        <h4>Fahim Ahmed</h4>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="reviewer-meta">Local Guide • Dine-in • Zindabazar, Sylhet</span>
+                    </div>
+                </div>
+                <p class="review-quote">
+                    "Best Kacchi Biriyani in Sylhet! Authentic taste, tender meat, and generous portion sizes. Their kitchen hygiene is clearly visible."
+                </p>
+            </div>
+
+            <!-- Review Card 2 -->
+            <div class="review-card review-card-2">
+                <div class="reviewer-header">
+                    <img src="https://t3.ftcdn.net/jpg/19/24/03/50/360_F_1924035011_JyvtJNByiTms0woooP9b1vZKrEU1cCWA.jpg" alt="Nusrat Jahan">
+                    <div>
+                        <h4>Nusrat Jahan</h4>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="reviewer-meta">Verified Diner • WhatsApp Delivery • Amberkhana</span>
+                    </div>
+                </div>
+                <p class="review-quote">
+                    "Very hygienic kitchen and super prompt delivery via WhatsApp. The food arrived piping hot in Uposhohor. Highly recommend Sindi Food!"
+                </p>
+            </div>
+
+            <!-- Review Card 3 (ছবির সাথে মিলিয়ে নাম Sadia Islam করা হয়েছে) -->
+            <div class="review-card review-card-3">
+                <div class="reviewer-header">
+                    <img src="https://plus.unsplash.com/premium_photo-1677368597077-009727e906db?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Sadia Islam">
+                    <div>
+                        <h4>Sadia Islam</h4>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="reviewer-meta">Regular Customer • Takeaway • Sylhet City</span>
+                    </div>
+                </div>
+                <p class="review-quote">
+                    "The Sindhi mutton curry has a genuine traditional flavor you rarely find elsewhere in town. 10/10 service and warm hospitality."
+                </p>
+            </div>
+        </div>
+
+        <!-- Mobile Pagination Dots -->
+        <div class="review-dots" id="reviewDots">
+            <span class="r-dot active"></span>
+            <span class="r-dot"></span>
+            <span class="r-dot"></span>
+        </div>
+
+        <div class="reviews-cta">
+            <a href="#reviews" class="btn-google-review">Write a Review on Google <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- 6. About, Location & Footer -->
+    <footer class="site-footer" id="location">
+        <div class="footer-grid">
+            <!-- Col 1: Brand & Bio -->
+            <div class="footer-col">
+                <h3 class="footer-brand">Sindi Food</h3>
+                <p class="footer-bio">
+                    Serving Sylhet with care and culinary expertise for 10+ years. Traditional flavours, hygienic preparation, and heartfelt hospitality.
+                </p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <!-- Col 2: Opening Hours -->
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <p>Daily: 11:00 AM – 11:00 PM</p>
+                <p class="footer-subtext">Dine-in, Takeaway & Direct Delivery</p>
+            </div>
+
+            <!-- Col 3: Delivery Areas & Contact -->
+            <div class="footer-col">
+                <h4>Delivery Areas</h4>
+                <p>Zindabazar, Amberkhana, Uposhohor, Tilagor & Sylhet City</p>
+                <h4 class="mt-16">Contact</h4>
+                <p><i class="fa-solid fa-phone"></i> +880 1712-345678</p>
+                <p><i class="fa-solid fa-envelope"></i> info@sindifood.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> East Zindabazar, Sylhet</p>
+            </div>
+
+            <!-- Col 4: Find Us / Map -->
+            <div class="footer-col">
+                <h4>Find Us / Map</h4>
+                <div class="footer-map-box">
+                    <iframe 
+                        src="https://maps.app.goo.gl/JDoCs891yCXXNDp78" 
+                        width="100%" 
+                        height="130" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                    <div class="map-pin-label">
+                        <i class="fa-solid fa-location-pin"></i> Sylhet City Center Pin • East Zindabazar
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2027 Sindi Food. All Rights Reserved. | Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+
+    <!-- Fixed Mobile Sticky Bottom WhatsApp Bar -->
+    <a href="https://wa.me" target="_blank" class="mobile-sticky-wa">
+        <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp (Direct)
+    </a>
+
+    <!-- External JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
+
